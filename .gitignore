@@ -1,0 +1,47 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+lib/
+/lib-rs/
+/lib/forge-std/
+/lib/openzeppelin-contracts/
+/lib/solidity-bytes-utils/
+/lib/solmate/
+/lib/chainlink-brownie-contracts/
+lib/hardhat/
+lib/hardhat-deploy/
+lib/hardhat-deploy-ethers/
+# Dependency directories
+node_modules/
+vendor/
+# Optional npm cache directory
+.npm
+.npmrc
+# Optional eslint cache
+.eslintcache
+# Optional stylelint cache
+.stylelintcache
+# Mac system files
+.DS_Store
+# Windows system files
+Thumbs.db
+# Solidity Visual Auditor files
+.sva-stats.json
+
+# Hardhat files
+hh-config.json
+# Hardhat cache
+cache/
+zkout/
+
